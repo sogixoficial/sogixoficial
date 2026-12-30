@@ -1,16 +1,13 @@
-## Hi there 👋
+# Soniel Guedes
 
-<!--
-**sogixoficia/sogixoficia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Técnico de Agricultura Digital Sênior no setor sucroenergético, com mais de 14 anos de experiência em automação agrícola, centro de operações (COA/COI), telemetria, IoT e conectividade no campo.
 
-Here are some ideas to get you started:
+## Sistemas que desenvolvo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **SILO OPS** — Sistema de Inteligência Logística Operacional: https://central.siloops.com.br
+- **SOGIX Logística** — Gestão de empresas, usinas e logística CCT: https://central.rotas.sogix.com.br
+
+## Contato
+
+- LinkedIn: https://www.linkedin.com/in/soniel-guedes
+- Mineiros, Goiás, Brasil
